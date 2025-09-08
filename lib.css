@@ -1,0 +1,95 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    text-align: center;
+}
+label{
+    padding: 5px;
+}
+input{
+    padding: 5px;
+}
+.book{
+    flex-direction: column;
+    justify-content: center;
+    max-width: 200px;
+    background-color: rgb(235, 234, 234);
+    margin: 15% auto;
+    padding: 40px;
+    height: 300px;
+    width: 300px;
+    border-radius: 5px;
+    
+    display: none;
+    box-shadow: 0px 5px 7px 0px rgb(47, 47, 47);
+    position: absolute;
+    z-index: 2000;
+}
+.book > h2{
+    margin: 0;
+    padding: 0;
+}
+.criarLivro{
+    margin-top: 20px;
+}
+.fechar{
+    position: relative;
+    left: 125px;
+    bottom: 70px;
+    cursor: pointer;
+}
+.estante{
+    display: flex;
+    gap: 15px;
+}
+button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    border-style: none;
+    color: aliceblue;
+    background-color: rgb(30, 171, 236);
+    cursor: pointer;
+}
+.reset{
+    background-color: rgb(187, 42, 31);
+    cursor: pointer;
+}
+.livroadd{
+    width: 250px;
+    height: 250px;
+    padding: 10px;
+    border: solid black 0.5px;
+    border-radius: 5px;
+    box-shadow: 0px 5px 7px 0px rgb(47, 47, 47);
+    position: relative;
+}
+.apagarLivro{
+    position:relative;
+    top: 10px;
+    left: 165px
+}
+.modal{
+    display:flex;
+    justify-content: center;
+}
+.blur{
+    filter: blur(4px);
+}
+
+.l{
+    padding: 5px 10px;
+    background-color: rgb(62, 62, 62);
+    color: aliceblue;
+    border-radius: 5px;
+    margin: 0;
+}
+
+.removeBook{
+    margin-top: 55px;
+    background-color: rgb(187, 42, 31);
+    transition: 0.3s;
+}
+.removeBook:hover{
+    background-color: rgb(245, 146, 139)
+}
